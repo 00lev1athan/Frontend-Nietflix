@@ -1,24 +1,25 @@
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-import Login from './login.tsx'
-//import './App.css'
+
+import Login from "./login.tsx";
+import Movie from "./Movie";
 
 function App() {
+    const isLogedIn: boolean = true;
 
-  const isLogedIn:boolean = false;
-if (isLogedIn) {
-    return (
-    <>
-
-    </>
-  )
+    if (isLogedIn) {
+        return (
+            <>
+                <h1>Nietflix</h1>
+                <Movie title="Inception" year={2010} rating={7.7} />
+                <Movie title="Peaky Blinders" year={2020} rating={10} />
+            </>
+        );
+    } else {
+        return (
+            <>
+                <Login />
+            </>
+        );
+    }
 }
-else{
-return (  <>
-<Login></Login>
-  </>)
-}
 
-
-}
-
-export default App
+export default App;
