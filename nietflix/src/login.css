@@ -1,0 +1,51 @@
+
+@font-face { /*Import Netflix Font*/
+    font-family: 'Netflix';
+    src: url('./assets/nfFont.otf') format("opentype");
+}
+
+
+.input{
+
+    height:30px;
+    border-radius: 20px;
+    border-style:initial;
+    padding-bottom: 2px;
+    display: inherit;
+    width: 100%;
+    padding-bottom: 10px;
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+.inputContainer{
+    padding-bottom: 20px;
+}
+.login_Container{
+    padding: 3em;
+    display:grid;
+    align-items: center;
+    width: 100%;
+    vertical-align: text-top;
+    background-color: #242424;
+    border-color: black;
+    border-style: solid;
+    border-radius: 1px;
+}
+
+.loginTitle {
+    text-align: center;
+}
+.Title{
+    font-family: Netflix;
+    text-align: center;
+    color:red;
+    font-size: 100pt;
+    align-items: center;
+
+}
+
+.logo {
+    object-fit: contain;
+    place-items:inherit;
+}
